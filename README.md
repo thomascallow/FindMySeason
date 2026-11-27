@@ -9,5 +9,5 @@ The engine converts sRGB samples to D65 CIELAB, aggregates neighbourhood and reg
 ## Sources
 
 Li et al. (2025), Fashion and Textiles 12, 27. https://doi.org/10.1186/s40691-025-00433-y (clothing-to-clothing harmony, not seasonal classification).
-Perrett & Sprengelmeyer (2021), i-Perception 12(6). https://doi.org/10.1177/20416695211053361 (limited facial stimulus population; clothing preferences, not validated seasons).
+Perrett & Sprengelmeyer (2021), i-Perception 12(6). https://doi.org/10.1177/20416695211053361 (limited facial stimulus population).
 MediaPipe Face Landmarker: https://ai.google.dev/edge/mediapipe/solutions/vision/face_landmarker/web_js
