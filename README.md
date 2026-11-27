@@ -2,7 +2,7 @@
 
 https://thomascallow.github.io/FindMySeason/
 
-A static four-season colour analysis prototype. No backend, API key or build step. Photos remain in browser memory, automatic facial landmark detection downloads MediaPipe assets from jsDelivr and Google. Manual sampling works if the CDN fails. Use JPEG, PNG or WebP under 20 MB.
+A static seasonal colour analysis prototype. No backend, API key or build step. Photos remain in browser memory, automatic facial landmark detection downloads MediaPipe assets from jsDelivr and Google. Manual sampling works if the CDN fails. Use JPEG, PNG or WebP under 20 MB.
 
 ## Method and limitations
 
