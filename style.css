@@ -1,0 +1,258 @@
+:root {
+  font-family: system-ui, sans-serif;
+  color: #263b34;
+  background: #f6f3eb;
+  font-size: 16px;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+}
+main {
+  max-width: 1080px;
+  margin: auto;
+  padding: 28px 24px 40px;
+}
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  border-bottom: 1px solid #d8d9ce;
+  padding-bottom: 18px;
+}
+.brand,
+.eyebrow {
+  font-size: 12px;
+  font-weight: 750;
+  letter-spacing: 0.15em;
+}
+.tag,
+.small {
+  font-size: 12px;
+  color: #52645b;
+}
+.intro {
+  padding: 36px 0 26px;
+}
+h1 {
+  font-family: Georgia, serif;
+  font-size: clamp(42px, 7vw, 78px);
+  font-weight: 400;
+  letter-spacing: -0.05em;
+  margin: 0;
+}
+p {
+  line-height: 1.55;
+  color: #52645b;
+}
+h2 {
+  font-size: 16px;
+  margin: 0 0 16px;
+}
+h3 {
+  font:
+    400 48px Georgia,
+    serif;
+  margin: 8px 0;
+}
+h4 {
+  margin: 24px 0 8px;
+}
+.layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  align-items: start;
+}
+.panel {
+  background: #fffdf8;
+  border: 1px solid #dddfd4;
+  border-radius: 18px;
+  padding: 24px;
+  min-width: 0;
+}
+.upload {
+  display: block;
+  background: #e7eee3;
+  border: 1px dashed #78917b;
+  padding: 26px 15px;
+  text-align: center;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 700;
+}
+.upload span {
+  display: block;
+  font-weight: 400;
+  font-size: 12px;
+  margin-top: 8px;
+}
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+.visually-hidden:focus-visible + .upload,
+button:focus-visible,
+label:focus-within {
+  outline: 3px solid #b37439;
+}
+canvas {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+  margin: 16px auto;
+  touch-action: manipulation;
+}
+button,
+select {
+  font: inherit;
+}
+button {
+  cursor: pointer;
+  border: 0;
+  border-radius: 8px;
+  padding: 12px 15px;
+  background: #284b3a;
+  color: white;
+  font-weight: 650;
+  margin: 5px 0;
+}
+button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+.secondary {
+  background: #e7ebe3;
+  color: #263b34;
+}
+.check {
+  display: block;
+  margin: 14px 0;
+  font-size: 14px;
+}
+.placeholder {
+  display: flex;
+  height: 110px;
+  border-radius: 10px;
+  overflow: hidden;
+}
+.placeholder i {
+  flex: 1;
+  background: #c3a36e;
+}
+.placeholder i:nth-child(2) {
+  background: #a9b6aa;
+}
+.placeholder i:nth-child(3) {
+  background: #bd8071;
+}
+.placeholder i:nth-child(4) {
+  background: #576d83;
+}
+.palette {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 6px;
+}
+.swatch {
+  min-width: 0;
+  font-size: 11px;
+}
+.chip {
+  height: 50px;
+  border-radius: 6px;
+  border: 1px solid #0001;
+}
+.notice {
+  background: #f0eadb;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 13px;
+}
+.score {
+  display: grid;
+  grid-template-columns: 65px 1fr 35px;
+  gap: 8px;
+  align-items: center;
+  font-size: 13px;
+  margin: 9px 0;
+}
+.track {
+  background: #e7ebe3;
+  height: 8px;
+  border-radius: 9px;
+  overflow: hidden;
+}
+.track i {
+  display: block;
+  height: 100%;
+  background: #65836f;
+}
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.buttons button {
+  background: #e7ebe3;
+  color: #263b34;
+  font-size: 13px;
+}
+.buttons button[aria-pressed="true"] {
+  background: #284b3a;
+  color: white;
+}
+.drape {
+  padding: 12px;
+  border-radius: 10px;
+}
+.drape canvas {
+  margin: 0 auto;
+}
+.compare {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+.compare button {
+  background: #e7ebe3;
+  color: #263b34;
+  padding: 8px;
+  font-size: 13px;
+}
+.compare canvas {
+  margin: 0 auto 6px;
+}
+footer {
+  border-top: 1px solid #d8d9ce;
+  margin-top: 28px;
+  padding-top: 20px;
+  font-size: 13px;
+}
+a {
+  color: #285a49;
+}
+[hidden] {
+  display: none !important;
+}
+@media (max-width: 720px) {
+  main {
+    padding: 20px 14px;
+  }
+  .layout {
+    grid-template-columns: 1fr;
+  }
+  .panel {
+    padding: 18px;
+  }
+  .tag {
+    text-align: right;
+  }
+}
